@@ -2,11 +2,18 @@
 
 > **continuity role:** operational checkpoint  
 > **status:** current  
-> **last verified:** 2026-11-11
+> **last verified:** 2026-12-01
 > **owns:** verified current state, active work, known gaps, and next useful action  
 > **update when:** a meaningful stopping point changes any of those facts
 
 ## Verified checkpoint
+
+The homepage links to the tic xenotation calculator at `/xenotation/` with
+the calculator’s seal. The icon is served from the satellite repository.
+The homepage currently lists three transmissions. The field-note 003 release
+described below reached remote main at `d67846c` and its Pages run succeeded.
+
+*Previous verification, recorded 2026-11-11*
 
 the resonatrix station has two live agentic field notes and a third locally
 verified release prepared above `origin/main`. the series-aware dispatch layout
@@ -85,8 +92,7 @@ writing ground.
 - `/cootie-oracle/` remains a subordinate folded-corner route.
 - optional series metadata produces a dispatch mantle and source colophon while
   preserving a portable markdown body.
-- two agentic field notes are live in the homepage writing signal and public
-  archive; a third is prepared locally for a later owner-operated push. the
+- three agentic field notes are live in the homepage writing signal. the
   explicit footer channel exposes the archive without hiding its name behind
   hover, and case-local trace references remain plain text.
 - current unlisted writing emits direct-url pages with `noindex,nofollow` and
@@ -98,7 +104,6 @@ writing ground.
 
 ## Incomplete or broken
 
-- field note 003 is locally prepared but has not been pushed or deployed.
 - no substack crosspost has been prepared or posted.
 - github pages currently warns that several pinned actions target deprecated
   node.js 20 while being forced onto node.js 24; the 002 build and deploy still
@@ -109,22 +114,18 @@ writing ground.
 ## Active work
 
 - accepted spec: none; retired at `specs/resonatrix-station-revamp.md`
-- current focus: field note 003 release-ready locally, awaiting the intended
-  one-to-two-day publication interval and owner-operated push
+- current focus: xenotation discovery from the homepage
 - blockers: none
 
 ## Next useful action
 
-after the intended interval, run `git push origin main`, then verify the github
-pages workflow and live field-note 003 route before any separate substack
-crosspost.
+For changes to the xenotation seal, check the homepage link and the
+calculator tab together. The calculator repository owns the shared SVG.
 
 ## Re-entry notes
 
 - configuration required: none
-- persistent state: two deployed public field notes plus one locally prepared
-  field-note 003 release commit, alongside the tracked layout, test, template
-  guidance, and continuity changes
+- persistent state: three deployed public field notes and their tracked layouts
 - external dependencies: google fonts and the separately owned satellite sites
 - privacy warning: the public source is derived writing only; never add the raw
   exchange or mappings from opaque case-local references into this repository

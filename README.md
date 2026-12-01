@@ -85,6 +85,7 @@ private drafts remain under ignored `_drafts/` until an explicit release.
 
 - `/geomatria/` is geogematria's separately deployed public atlas.
 - `/upward/` is the separately deployed integer morphology instrument.
+- `/xenotation/` converts between decimal and tic xenotation. Its homepage link uses the calculator’s copper seal.
 - `/cootie-oracle/` is the separately deployed field oracle.
 - `cyphers.news` is an external collective signal.
 

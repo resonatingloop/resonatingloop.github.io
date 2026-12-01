@@ -204,6 +204,7 @@ a { color: inherit; }
 .plate[data-tuned="cyphers"] .rings__group circle:last-child { stroke: var(--ember-bright); }
 .plate[data-tuned="upward"] .rings__lattice { opacity: 0.84; }
 .plate[data-tuned="upward"] .rings__group circle:nth-child(even) { stroke: var(--iris-2); }
+.plate[data-tuned="xenotation"] .rings__group circle:nth-child(2) { stroke: var(--ember-bright); }
 .plate[data-tuned="cootie"] .rings__spokes line:nth-child(3),
 .plate[data-tuned="cootie"] .rings__spokes line:nth-child(4) { stroke: var(--iris-2); opacity: 0.64; }
 
@@ -369,6 +370,13 @@ a { color: inherit; }
 .signal--writing {
   top: calc(50% + 185px);
   left: calc(50% + 205px);
+}
+
+@media (min-width: 761px) {
+  .signal--xenotation {
+    top: calc(50% - 200px);
+    left: calc(50% + clamp(120px, 19vw, 265px));
+  }
 }
 
 .signal--cootie {
@@ -1032,6 +1040,7 @@ body:not(.body--writing-series) .prose__home {
   .rings { width: min(88vh, 620px); height: min(88vh, 620px); }
   .signal--geo { top: calc(50% - 235px); }
   .signal--cyphers { top: calc(50% - 235px); }
+  .signal--xenotation { top: calc(50% - 165px); }
   .signal--upward { top: calc(50% + 155px); }
   .station-footer { bottom: 1.4rem; }
 }

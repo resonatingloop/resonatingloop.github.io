@@ -61,6 +61,7 @@ test('production output publishes only the public writing collection', (t) => {
   assert.match(home, /href="\/geomatria\/"/);
   assert.match(home, /href="https:\/\/cyphers\.news\/"/);
   assert.match(home, /href="\/upward\/"/);
+  assert.match(home, /href="\/xenotation\/"[^>]*>\s*<img[^>]+src="https:\/\/resonatrix\.tech\/xenotation\/seal\.svg"/);
   assert.match(home, /href="\/cootie-oracle\/"/);
   assert.match(home, /href="\/writing\/"/);
   assert.match(home, /<a class="channel" href="\/writing\/">writing<\/a>/);
