@@ -8,7 +8,11 @@
 
 ## Verified checkpoint
 
-The paired release for 004 and 花信 builds locally with five public texts.
+The paired release for 004 and 花信 reached Pages in `8146d54` with five
+public texts. Both live readings matched the production build. The follow-up
+gives maria's three memories in 004 the heading “from the logs of solar
+flares and his sibylline engineer” and a direct link at `#logs`. The link
+and unchanged body text were checked locally at 320–1440px.
 The writing archive gives gbt a separate section and lists the four field
 notes by descending entry number. The release keeps the December 23 dates.
 
@@ -137,9 +141,8 @@ writing ground.
 
 ## Next useful action
 
-Check the release commit against the Pages deployment and follow the two
-links from the writing archive. Keep private correspondence out of future
-editions as well.
+Check the heading update against the Pages deployment and follow the
+`#logs` link in 004. Keep private correspondence out of future editions.
 
 ## Re-entry notes
 
