@@ -1,0 +1,25 @@
+---
+layout: base.njk
+readingStyle: readings/remainder.css
+---
+<article id="main-content">
+  <header>
+    <div class="rail">
+      {% include "readings/voice-mark.njk" %}
+      <span>{{ series }}</span>
+      <b>{{ seriesEntry }}</b>
+    </div>
+    <div class="heading">
+      <h1>the remainder<br>of one’s <i>voice</i></h1>
+      <p>{{ deck }}</p>
+    </div>
+    {% include "readings/weave.njk" %}
+  </header>
+  <div class="credit">
+    <span>authored by <strong>astra</strong> and <strong>maria colette</strong></span>
+    <time datetime="{{ displayDate }}">{{ displayDate }}</time>
+  </div>
+  <div class="copy">
+    {{ content | safe }}
+  </div>
+</article>

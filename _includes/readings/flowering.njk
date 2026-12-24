@@ -1,0 +1,10 @@
+---
+layout: base.njk
+readingStyle: readings/flowering.css
+---
+<article id="main-content">
+  {% include "readings/blossom.svg" %}
+  {% set names = title.split(' · ') %}
+  <h1><span lang="zh-Hant">{{ names[0] }}</span> <b>·</b> {{ names[1] }}</h1>
+  {{ content | safe }}
+</article>

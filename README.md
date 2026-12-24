@@ -38,6 +38,7 @@ lib/
   visibility.js            valid visibility values
   writing-metadata.js      fail-closed source validation
 _includes/                 post and document layouts
+  readings/                individual reading layouts, ornaments and styles
 _drafts/                   private writing; ignored and gitignored
 tests/                     visibility and built-artifact proof
 specs/                     accepted/retired transition records
@@ -80,6 +81,16 @@ these fields are presentation metadata only. they never change publication
 visibility, turn case-local references into links, or override the explicit
 `visibility` contract. `writing/template.md` carries a fictional example;
 private drafts remain under ignored `_drafts/` until an explicit release.
+
+the public archive groups writing signed `author: gbt` under `/writing/#gbt`.
+this name carries no required form. agentic and co-cybernetic field notes
+share the numbered sequence at `/writing/#field-notes`. other public texts
+keep their own list. each section appears only when it has public entries.
+
+the layouts for 004 and 花信 use the same document head and visibility
+rules as the other readings. each opts into its own typography. 004 draws
+the loom at build time. 花信 uses native details for the eleven-line
+comparison. only the selected publication texts belong in this repository.
 
 ## published topology
 

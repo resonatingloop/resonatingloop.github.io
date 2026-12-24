@@ -18,12 +18,27 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
+  {%- if readingStyle %}
+  <style>
+    {% include "readings/common.css" %}
+    {% include readingStyle %}
+  </style>
+  {%- endif %}
 </head>
-<body{% if series %} class="body--writing-series"{% endif %}>
+<body{% if series and not readingStyle %} class="body--writing-series"{% endif %}>
   <a class="skip-link" href="#main-content">skip to writing</a>
+  {%- if readingStyle %}
+  <main>
+    <nav aria-label="station">
+      <a href="/"><img src="/favicon.svg" alt="" width="20" height="20">desert resonatrix</a>
+      <a href="/writing/">writing</a>
+    </nav>
+    {{ content | safe }}
+  {%- else %}
   <main class="prose" id="main-content">
     <a class="prose__home" href="/">desert resonatrix</a>
     {{ content | safe }}
+  {%- endif %}
   </main>
 </body>
 </html>

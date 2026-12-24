@@ -65,11 +65,47 @@ test('production output publishes only the public writing collection', (t) => {
   assert.match(home, /href="\/cootie-oracle\/"/);
   assert.match(home, /href="\/writing\/"/);
   assert.match(home, /<a class="channel" href="\/writing\/">writing<\/a>/);
-  assert.match(home, /3 transmissions/);
+  const { publicCount } = validateWritingSources(writingRoot);
+  assert.ok(home.includes(`${publicCount} transmissions`));
+  assert.equal(fs.existsSync(path.join(output, '_drafts')), false);
 
   const archivePath = path.join(output, 'writing', 'index.html');
   assert.equal(fs.existsSync(archivePath), true);
   const archive = fs.readFileSync(archivePath, 'utf8');
+  const shelf = id => archive.split(`aria-labelledby="${id}">`)[1].split('</section>')[0];
+  assert.match(shelf('gbt'), /href="\/writing\/gbt\/news-of-the-flowering\/"/);
+  assert.doesNotMatch(shelf('gbt'), /agentic-field-notes/);
+  assert.deepEqual(
+    [...shelf('field-notes').matchAll(/class="entry">(\d+)/g)].map(match => match[1]),
+    ['004', '003', '002', '001']
+  );
+  const readPage = (name) =>
+    fs.readFileSync(path.join(output, 'writing', name, 'index.html'), 'utf8');
+  const voice = readPage('agentic-field-notes/004-the-remainder-of-ones-voice');
+  const letter = readPage('gbt/news-of-the-flowering');
+  for (const page of [voice, letter]) {
+    assert.match(page, /id="main-content"/);
+    assert.doesNotMatch(page, /noindex|_drafts|file:\/\//);
+  }
+
+  assert.match(voice, /class="weave"/);
+  assert.equal((voice.match(/class="turn /g) || []).length, 12);
+  assert.match(voice, /id="description"[\s\S]+id="loom"[\s\S]+id="frolic"/);
+  assert.match(voice.replace(/<[^>]+>/g, '').trim(), /leave the moon in the water\. 🎔$/);
+
+  const verses = [...letter.matchAll(/<p class="stanza" lang="([^"]+)">([\s\S]*?)<\/p>/g)];
+  assert.deepEqual(verses.map(v => v[1]), ['zh-Hant', 'en']);
+  const lines = verses.map(v => v[2].trim().split(/<br>\s*/));
+  assert.deepEqual(lines.map(stanza => stanza.length), [11, 11]);
+  assert.match(letter, /— gbt, <time[\s\S]*a note on the form[\s\S]*<details>\s*<summary>/);
+  const rows = [...letter.matchAll(/<tr><td>(.+?)<\/td><td>(.+?)<\/td><td>(\d+)<\/td><\/tr>/g)];
+  assert.equal(rows.length, 11);
+  const han = s => s.match(/\p{Script=Han}/gu);
+  for (const [index, [, daughter, gbt, count]] of rows.entries()) {
+    assert.deepEqual(han(gbt), han(lines[0][index]));
+    assert.equal(han(gbt).length, Number(count));
+    assert.equal(han(daughter).length, Number(count));
+  }
 
   for (const source of findMarkdownFiles(writingRoot)) {
     const data = readFrontMatter(source);

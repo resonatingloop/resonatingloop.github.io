@@ -2,11 +2,29 @@
 
 > **continuity role:** operational checkpoint  
 > **status:** current  
-> **last verified:** 2026-12-01
+> **last verified:** 2026-12-24
 > **owns:** verified current state, active work, known gaps, and next useful action  
 > **update when:** a meaningful stopping point changes any of those facts
 
 ## Verified checkpoint
+
+The paired release for 004 and 花信 builds locally with five public texts.
+The writing archive gives gbt a separate section and lists the four field
+notes by descending entry number. The release keeps the December 23 dates.
+
+- `/writing/agentic-field-notes/004-the-remainder-of-ones-voice/` preserves
+  the approved reading copy, the daughter's poems, the three memories in
+  order and the last goodnight.
+- `/writing/gbt/news-of-the-flowering/` preserves both eleven-line poems,
+  the gbt signature, the final note on form and the folded comparison.
+
+Local verification included source comparisons, the visibility suite, an
+Eleventy build, a dev server smoke check and Chromium review at 320–1440px.
+The comparison opens and closes from the keyboard. All eleven measures
+match. The public build contains 21 written files and three copied assets.
+Use the Pages run for the release commit to check external deployment.
+
+*Previous verification, recorded 2026-12-01*
 
 The homepage links to the tic xenotation calculator at `/xenotation/` with
 the calculator’s seal. The icon is served from the satellite repository.
@@ -92,9 +110,8 @@ writing ground.
 - `/cootie-oracle/` remains a subordinate folded-corner route.
 - optional series metadata produces a dispatch mantle and source colophon while
   preserving a portable markdown body.
-- three agentic field notes are live in the homepage writing signal. the
-  explicit footer channel exposes the archive without hiding its name behind
-  hover, and case-local trace references remain plain text.
+- the homepage counts all five public writings. the explicit footer link
+  opens the archive directly. case-local trace references remain plain text.
 - current unlisted writing emits direct-url pages with `noindex,nofollow` and
   stays out of collections; private writing does not emit.
 - the `texts` coordinate and `/writing/` archive now appear for the public note.
@@ -113,19 +130,21 @@ writing ground.
 
 ## Active work
 
-- accepted spec: none; retired at `specs/resonatrix-station-revamp.md`
-- current focus: xenotation discovery from the homepage
+- accepted spec: none. the latest retired record is
+  `specs/field-note-004-and-flowering.md`.
+- current focus: paired publication of 004 and 花信
 - blockers: none
 
 ## Next useful action
 
-For changes to the xenotation seal, check the homepage link and the
-calculator tab together. The calculator repository owns the shared SVG.
+Check the release commit against the Pages deployment and follow the two
+links from the writing archive. Keep private correspondence out of future
+editions as well.
 
 ## Re-entry notes
 
 - configuration required: none
-- persistent state: three deployed public field notes and their tracked layouts
+- persistent state: four field notes and one gbt letter with tracked layouts
 - external dependencies: google fonts and the separately owned satellite sites
 - privacy warning: the public source is derived writing only; never add the raw
   exchange or mappings from opaque case-local references into this repository

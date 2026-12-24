@@ -1,0 +1,31 @@
+html { color-scheme: dark; }
+nav, nav a {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+}
+nav { justify-content: space-between; }
+nav a {
+  text-decoration: none;
+  font: 400 .71rem/1.5 var(--font-mono);
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  padding: .6rem 0;
+  color: #c8bdaf;
+}
+nav a:first-child { color: var(--ember-bright); }
+a { color: var(--petal, var(--ember)); text-underline-offset: .25em; }
+a:hover { color: var(--iris); }
+:focus-visible { outline: 2px solid var(--iris); outline-offset: 5px; }
+
+@media (max-width: 760px) {
+  nav a {
+    font-size: .65rem;
+    letter-spacing: .12em;
+    gap: .58rem;
+  }
+}
+
+@media print {
+  nav, .skip-link { display: none; }
+}

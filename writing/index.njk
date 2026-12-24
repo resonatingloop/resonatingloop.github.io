@@ -5,18 +5,42 @@ visibility: public
 override:tags: []
 eleventyExcludeFromCollections: true
 ---
-<h1>writing</h1>
+{% set notes = [] %}
+{% set gbt = [] %}
+{% set other = [] %}
+{% for post in collections.writing | reverse %}
+  {% if post.data.author == 'gbt' %}
+    {% set _ = gbt.push(post) %}
+  {% elif post.data.series == 'agentic field notes' or post.data.series == 'co-cybernetic field notes' %}
+    {% set _ = notes.push(post) %}
+  {% else %}
+    {% set _ = other.push(post) %}
+  {% endif %}
+{% endfor %}
 
-{#- The archive lists collections.writing, which is PUBLIC-ONLY by construction
-    (non-public posts are excluded from all collections in the chokepoint,
-    writing/posts/posts.11tydata.js). Newest first. -#}
-<ul class="archive">
-{%- for post in collections.writing | reverse %}
-  <li>
-    <a href="{{ post.url }}">{{ post.data.title }}</a>
-    {% if post.data.date %}<time>{{ post.data.date }}</time>{% endif %}
-  </li>
-{%- else %}
-  <li>nothing here yet.</li>
-{%- endfor %}
-</ul>
+{% macro shelf(id, label, posts) %}
+{% if posts.length %}
+<section class="shelf" aria-labelledby="{{ id }}">
+  <h2 id="{{ id }}">
+    {% if id == 'gbt' %}{% include "readings/flower-ornament.njk" %}{% endif %}
+    {{ label }}
+  </h2>
+  <ul class="archive">
+  {% for post in posts %}
+    <li>
+      <a href="{{ post.url }}">
+        {% if post.data.seriesEntry %}<span class="entry">{{ post.data.seriesEntry }}</span>{% endif %}
+        <span>{{ post.data.title }}</span>
+      </a>
+      {% if post.data.date %}<time>{{ post.data.date }}</time>{% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% endmacro %}
+
+<h1>writing</h1>
+{{ shelf("gbt", "gbt", gbt) }}
+{{ shelf("field-notes", "field notes", notes | sort(true, false, 'data.seriesEntry')) }}
+{{ shelf("other-writing", "other writing", other) }}

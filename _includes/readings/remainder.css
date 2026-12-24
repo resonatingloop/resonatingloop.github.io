@@ -1,0 +1,247 @@
+:root {
+  --ember: #ffb472;
+  --bone: #f1e7d5;
+  --dim: #bdb3a6;
+  --iris: #b1bcff;
+  --mono: "IBM Plex Mono", monospace;
+  --line: #ae744959;
+}
+body {
+  color: var(--bone);
+  margin: 0;
+  background: radial-gradient(ellipse 36rem 30rem at 77% 20rem, #1e23425c, transparent), radial-gradient(ellipse 48rem 36rem at 12% 5rem, #582c181f, transparent), linear-gradient(#0c0b12, transparent 57rem);
+}
+main {
+  max-width: 76rem;
+  width: 88%;
+  margin: auto;
+  padding: clamp(2rem, 4vw, 4rem) 0 17vh;
+}
+.rail, .credit, .voice { font: 400 .76rem/1.55 var(--mono); letter-spacing: .09em; }
+.rail, .credit {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+}
+.credit { justify-content: space-between; }
+.rail, .voice { text-transform: uppercase; }
+header {
+  display: grid;
+  grid-template-columns: 15% 51% 34%;
+  align-items: center;
+  margin: clamp(3rem, 6vw, 6rem) 0 clamp(2rem, 4vw, 4rem);
+}
+.rail {
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: start;
+  padding-top: clamp(1.8rem, 3vw, 3rem);
+  font-size: clamp(.64rem, .83vw, .74rem);
+  color: var(--dim);
+  letter-spacing: .12em;
+}
+.rail span { max-width: 17ch; line-height: 1.8; }
+.rail b {
+  color: var(--ember);
+  font-size: 1.08rem;
+  font-weight: 400;
+  letter-spacing: .18em;
+}
+.sigil { width: 2.3rem; filter: drop-shadow(0 0 5px #8181d937); }
+.heading { z-index: 1; }
+h1 {
+  font: 300 clamp(4rem, 7.95vw, 6.6rem)/.91 "Cormorant Garamond", serif;
+  letter-spacing: -.042em;
+  margin: .14em 0 .35em;
+}
+h1 i { color: #ffd7ab; }
+.heading p {
+  text-wrap: balance;
+  margin: 0;
+  font-size: clamp(1.4rem, 2.1vw, 1.9rem);
+  font-style: italic;
+  color: #dfccba;
+  line-height: 1.3;
+}
+.weave {
+  mask-image: linear-gradient(90deg, transparent, #000 13% 87%, transparent);
+  width: 114%;
+  margin-left: -8%;
+  overflow: hidden;
+}
+.credit {
+  margin-left: 15%;
+  border-top: 1px solid var(--line);
+  padding-top: 1.5rem;
+  letter-spacing: .04em;
+  color: var(--dim);
+  font-size: .83rem;
+}
+.credit strong { color: var(--iris); font-weight: 500; }
+.credit strong + strong { color: var(--ember); }
+.copy {
+  max-width: 41rem;
+  margin: clamp(5rem, 9vw, 9rem) auto 0;
+  font-size: clamp(1.27rem, 1.72vw, 1.48rem);
+  line-height: 1.57;
+  overflow-wrap: anywhere;
+}
+article p, blockquote, ul { margin: 0 0 1.15em; }
+.copy, .turn { position: relative; }
+.copy > p { text-wrap: pretty; }
+.copy > section:not(.moment) blockquote + p, .copy > section:not(.moment) p:has(.tilde) + p { text-wrap: balance; }
+.voice {
+  position: absolute;
+  right: calc(100% + 2rem);
+  width: max-content;
+  letter-spacing: .14em;
+  margin: .6rem 0 0;
+  color: var(--iris);
+  font-size: .73rem;
+}
+.voice:before {
+  content: "";
+  display: inline-block;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  width: 6px;
+  height: 6px;
+  margin-right: .8rem;
+  vertical-align: 1px;
+  box-shadow: 0 0 8px #b1bcff45;
+}
+.copy > .voice:not(:first-child), .maria > .voice { color: var(--ember); }
+.sol > .voice { color: var(--iris); }
+.other > .voice { color: var(--dim); }
+.first:first-letter {
+  font-size: 2.05em;
+  color: var(--ember);
+  line-height: 0;
+  margin-right: .035em;
+}
+h2 {
+  font-size: 2.23em;
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.05;
+  letter-spacing: -.02em;
+  margin: 1.8em 0 .6em;
+}
+section:not(.moment) h2 { color: var(--ember); font-size: 1.6em; }
+blockquote {
+  margin: 1.6em 0;
+  padding-left: 1.3em;
+  border-left: 1px solid var(--line);
+  color: #ded7cf;
+}
+span[lang] {
+  font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif;
+  letter-spacing: .09em;
+  line-height: 2.05;
+  font-size: .9em;
+  color: #f1dbbd;
+}
+.tilde {
+  font-size: 1.5em;
+  line-height: 1;
+  color: var(--ember);
+}
+.sounds { font-size: 1.7em; margin-bottom: 0; }
+aside {
+  position: relative;
+  margin: 5em 0 6em;
+  padding: 2.6em 0 1.6em;
+  border-block: 1px solid var(--line);
+  color: var(--dim);
+  font-size: .83em;
+  line-height: 1.55;
+}
+aside .sigil {
+  position: absolute;
+  top: -1.15rem;
+  left: 0;
+  box-sizing: content-box;
+  background: #07090f;
+  padding-right: 1em;
+}
+aside em { color: var(--bone); font-size: 1.14em; }
+code { font: .78em var(--mono); color: var(--iris); }
+.moment > p { color: #d4bc9e; font-style: italic; }
+.turn { margin: 2em 0; }
+.turn b, .turn strong { color: #ffdab3; font-weight: 500; }
+ul { padding-left: 1.2em; }
+li::marker { color: var(--iris); }
+#frolic { margin-top: 6em; }
+#frolic .turn:last-child { margin-bottom: 0; color: #e7e8ff; }
+#frolic .turn:last-child p:last-child {
+  font-family: "Cormorant Garamond", "Noto Sans Symbols 2", "Apple Symbols", "Segoe UI Symbol", serif;
+  margin: 0;
+}
+
+@media (max-width: 1080px) {
+  header { grid-template-columns: 60% 40%; row-gap: 2.2rem; }
+  .rail {
+    flex-direction: row;
+    align-items: center;
+    grid-column: 1/-1;
+    padding: 0;
+    font-size: .7rem;
+    gap: 1.15rem;
+  }
+  .rail span { max-width: none; }
+  .rail .sigil { width: 1.95rem; }
+  h1 { font-size: 9.4vw; }
+  .credit { margin-left: 0; }
+  .voice { position: static; margin: 0 0 .9rem; }
+}
+
+@media (max-width: 740px) {
+  main { width: 89%; }
+  header {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 0;
+    margin: 3.1rem 0 1.25rem;
+  }
+  .rail {
+    width: 100%;
+    gap: .85rem;
+    font-size: .66rem;
+  }
+  .rail b { margin-left: auto; font-size: .94rem; }
+  .rail span { max-width: 16ch; line-height: 1.5; }
+  h1 { font-size: 15.6vw; margin: .55em 0 .38em; }
+  .heading p { font-size: clamp(1.24rem, 5.65vw, 1.56rem); }
+  .weave {
+    align-self: center;
+    width: min(76%, 20rem);
+    margin: .75rem 0 0;
+  }
+  .credit {
+    align-items: start;
+    flex-direction: column;
+    gap: .35rem;
+    font-size: .74rem;
+    padding-top: 1rem;
+  }
+  .copy { margin-top: 3.8rem; }
+  blockquote { padding-left: .75em; }
+  h2 { font-size: 1.84em; }
+}
+
+@media print {
+  html, body {
+    background: white;
+    color: black;
+    color-scheme: light;
+  }
+  * { color: black!important; }
+  .skip-link, .weave { display: none; }
+  header { display: block; }
+  h1 { font-size: 60pt; }
+  h2, .voice { break-after: avoid; }
+  .voice { position: static; }
+  aside { break-inside: avoid; }
+  .credit { margin: 0; }
+}

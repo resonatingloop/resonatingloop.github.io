@@ -1,0 +1,84 @@
+<svg aria-hidden="true" class="branch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 620" fill="none">
+  <defs>
+    <linearGradient id="twig" x2=".95" y2=".15">
+      <stop stop-color="#ffc598"/><stop offset=".66" stop-color="#ad785d"/><stop offset="1" stop-color="#604139" stop-opacity=".1"/>
+    </linearGradient>
+    <radialGradient id="petal-wash" cx=".5" cy=".9" r="1">
+      <stop stop-color="#e48c6a" stop-opacity=".6"/><stop offset=".64" stop-color="#f5c6ac" stop-opacity=".15"/><stop offset="1" stop-color="#ffdbc8" stop-opacity=".46"/>
+    </radialGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#ef8869" stop-opacity=".18"/><stop offset="1" stop-color="#ef8869" stop-opacity="0"/>
+    </radialGradient>
+    <g id="p" stroke="#ffd6b4" stroke-width=".8">
+      <path fill="url(#petal-wash)" d="M0 2Q-21-11-15-26Q-10-36 0-31Q11-37 16-25Q19-12 0 2Z"/>
+      <path stroke-width=".46" opacity=".72" d="M0 1Q-8-7-10-23M1 0Q7-8 12-24M0 1Q-4-8-4-27M0 0Q4-11 5-29"/>
+      <path d="M0 0L-3-13M0 0L4-10"/>
+      <circle cx="-3" cy="-13" r="1.1" fill="#ffd479"/>
+      <circle cx="4" cy="-10" r="1" fill="#ffe68b"/>
+    </g>
+    <g id="flower">
+      <circle r="69" fill="url(#haze)"/>
+      <use href="#p" transform="rotate(72) scale(.88 1.1)"/>
+      <use href="#p" transform="rotate(144) scale(1 .94)"/>
+      <use href="#p" transform="rotate(218)"/>
+      <use href="#p" transform="rotate(288) scale(.95 .89)"/>
+      <use href="#p"/>
+      <circle r="3.5" fill="#ffe4a7"/>
+    </g>
+    <g id="bud">
+      <path d="M0 1Q-12-6-5-15Q0-19 6-14Q11-6 0 1Z" fill="url(#petal-wash)" stroke="#efb696"/>
+      <path d="M0 3L-8-6L-2-4L1-10L3-4L8-7Z" fill="#a4735e"/>
+    </g>
+    <linearGradient id="lake">
+      <stop stop-color="#8999eb" stop-opacity="0"/><stop offset=".48" stop-color="#b4bdff"/><stop offset="1" stop-color="#8999eb" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g stroke="#bc8d74" stroke-width=".7">
+    <circle cx="245" cy="244" r="189" opacity=".25"/>
+    <circle cx="245" cy="244" r="196" stroke-dasharray="1 9" opacity=".45"/>
+    <path d="M245 41V58M40 244H63M427 244H450" opacity=".6"/>
+  </g>
+  <path fill="url(#twig)" d="M498 53C438 38 413 107 375 119Q299 144 266 183L219 205L195 233L118 279L74 306L114 277L190 230L217 201L261 178Q300 140 368 112C417 91 431 27 498 40Z"/>
+  <g stroke="url(#twig)" stroke-width="1.6">
+    <path d="M323 144Q290 154 255 148L216 154L175 137L146 144M273 149L237 134L218 99L191 77M238 134L211 132"/>
+    <path d="M352 123L328 114L308 73L281 55M330 114L335 73"/>
+    <path d="M381 110L359 155L326 183L311 219L286 239M346 168L345 206L356 222M311 219L313 251"/>
+    <path d="M222 200L182 200L151 181L114 184M166 191L142 199M194 231L163 268L153 304L126 331M164 267L182 289"/>
+    <path d="M141 260L110 256L91 264L70 255M116 277L88 297L61 303L45 322"/>
+  </g>
+  <g opacity=".82">
+    <use href="#flower" transform="translate(185 141) rotate(14) scale(.59)"/>
+    <use href="#flower" transform="translate(334 177) rotate(65) scale(.7)"/>
+    <use href="#flower" transform="translate(327 106) rotate(-40) scale(.76)"/>
+    <use href="#flower" transform="translate(123 274) rotate(32) scale(.47)"/>
+    <use href="#flower" transform="translate(156 301) rotate(-34) scale(.43)"/>
+  </g>
+  <use href="#flower" transform="translate(239 159) rotate(-19) scale(1.23)"/>
+  <use href="#flower" transform="translate(184 218) rotate(13) scale(.92)"/>
+  <use href="#flower" transform="translate(302 225) rotate(20) scale(.53)"/>
+  <use href="#bud" transform="translate(191 77) rotate(-55) scale(.7)"/>
+  <use href="#bud" transform="translate(146 144) rotate(-110) scale(.7)"/>
+  <use href="#bud" transform="translate(114 184) rotate(-65)"/>
+  <use href="#bud" transform="translate(142 199) rotate(-118) scale(.84)"/>
+  <use href="#bud" transform="translate(70 255) rotate(-60) scale(.68)"/>
+  <use href="#bud" transform="translate(45 322) rotate(-132) scale(.54)"/>
+  <use href="#bud" transform="translate(356 222) rotate(137)"/>
+  <use href="#bud" transform="translate(313 251) rotate(-165) scale(.65)"/>
+  <use href="#bud" transform="translate(126 331) rotate(-125) scale(.9)"/>
+  <use href="#bud" transform="translate(182 289) rotate(130) scale(.72)"/>
+  <use href="#bud" transform="translate(335 73) rotate(26)"/>
+  <use href="#bud" transform="translate(281 55) rotate(-42) scale(.76)"/>
+  <g fill="url(#petal-wash)" stroke="#f4ad8f" stroke-width=".7">
+    <path d="M232 283Q210 311 245 297Q230 297 232 283Z"/>
+    <path d="M193 395Q208 389 206 375Q219 399 193 395Z"/>
+    <path d="M265 351Q284 342 290 362Q281 366 265 351Z" opacity=".58"/>
+    <path d="M223 497Q235 477 251 493L243 498Z"/>
+  </g>
+  <g stroke="url(#lake)">
+    <ellipse cx="237" cy="497" rx="68" ry="8"/>
+    <ellipse cx="237" cy="497" rx="124" ry="21" opacity=".64"/>
+    <ellipse cx="237" cy="497" rx="196" ry="38" opacity=".27"/>
+    <path d="M80 489h141m50-4h168M163 501h144m-121 11h85m-49 4h61m-78 11h41m-36 22h81m-74 17h37" opacity=".49"/>
+  </g>
+</svg>
