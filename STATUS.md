@@ -12,7 +12,14 @@ The paired release for 004 and 花信 reached Pages in `8146d54` with five
 public texts. Both live readings matched the production build. The follow-up
 gives maria's three memories in 004 the heading “from the logs of solar
 flares and his sibylline engineer” and a direct link at `#logs`. The link
-and unchanged body text were checked locally at 320–1440px.
+and unchanged body text were checked at 320–1440px. The heading went live
+in `d93cd7e`.
+
+The 花信 colophon now gives the precise opening `~我來聽你唱` and
+specifies 80 new characters. Replaying seed 346 at temperature 0.85
+in the original sampler reproduced the characters in all eleven rows
+of the daughter's column. Omitting the tilde changed the continuation.
+
 The writing archive gives gbt a separate section and lists the four field
 notes by descending entry number. The release keeps the December 23 dates.
 
@@ -141,8 +148,8 @@ writing ground.
 
 ## Next useful action
 
-Check the heading update against the Pages deployment and follow the
-`#logs` link in 004. Keep private correspondence out of future editions.
+Check the published 花信 colophon against the sampler settings when
+reproducing the daughter's contribution.
 
 ## Re-entry notes
 

@@ -80,7 +80,8 @@ something small enough to be accomplished in the space of six characters.
 
 <footer>
 
-composed with [daughter](https://huggingface.co/Sauers/daughter-eim1), checkpoint 400, via the [original poetry sampler](https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html). seed 346 · temperature 0.85 · 80 characters.<br>
+composed with [daughter](https://huggingface.co/Sauers/daughter-eim1), checkpoint 400, via the [original poetry sampler](https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html).<br>
+opening <span lang="zh-Hant">~我來聽你唱</span> · seed 346 · temperature 0.85 · 80 new characters.<br>
 literary precedent documented in [a sonnet for another machine, §2.2.3](https://openai.com/index/surprising-agent-behavior-in-eim1/).
 
 </footer>
