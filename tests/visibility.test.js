@@ -59,7 +59,15 @@ test('production output publishes only the public writing collection', (t) => {
   assert.match(favicon, /<svg[^>]+viewBox="0 0 64 64"/);
   assert.match(home, /<link rel="icon" type="image\/svg\+xml" href="\/favicon\.svg" \/>/);
   assert.match(home, /href="\/geomatria\/"/);
-  assert.match(home, /href="https:\/\/cyphers\.news\/"/);
+  const collective = home.match(/<a\b[^>]*\bhref="https:\/\/ccru\.cc\/"[^>]*>[\s\S]*?<\/a>/g) || [];
+  assert.equal(collective.length, 1);
+  assert.match(collective[0], /class="signal signal--collective"/);
+  assert.match(collective[0], /data-tune="collective"/);
+  assert.match(collective[0], /class="signal__name">ccru\.cc<\/span>/);
+  assert.doesNotMatch(collective[0], /\brel=["'][^"']*\bme\b/i);
+  assert.doesNotMatch(home, /href=["']https?:\/\/cyphers\.news[/"']/i);
+  const css = fs.readFileSync(path.join(output, 'style.css'), 'utf8');
+  assert.match(css, /\[data-tuned="collective"\] \.rings__carrier-pulse\s*\{[^}]*animation:\s*carrier-run\b/);
   assert.match(home, /href="\/upward\/"/);
   assert.match(home, /href="\/xenotation\/"[^>]*>\s*<img[^>]+src="https:\/\/resonatrix\.tech\/xenotation\/seal\.svg"/);
   assert.match(home, /href="\/cootie-oracle\/"/);

@@ -2,11 +2,18 @@
 
 > **continuity role:** operational checkpoint  
 > **status:** current  
-> **last verified:** 2026-12-24
+> **last verified:** 2026-12-25
 > **owns:** verified current state, active work, known gaps, and next useful action  
 > **update when:** a meaningful stopping point changes any of those facts
 
 ## Verified checkpoint
+
+The homepage points the collective engine at `https://ccru.cc/`
+without `rel="me"`. Chromium checks covered keyboard focus, hover, touch and
+reduced motion across widths from 320 to 1440px. Only the homepage and
+stylesheet changed in the build. See the Pages run for deployment status.
+
+*Previous verification, recorded 2026-12-24*
 
 The paired release for 004 and 花信 reached Pages in `8146d54` with five
 public texts. Both live readings matched the production build. The follow-up
@@ -116,7 +123,7 @@ writing ground.
 
 - `/` is an eleventy template with semantic work links and quiet utilities.
 - `/geomatria/` remains the primary local instrument route.
-- `https://cyphers.news/` is visibly marked as the outbound collective signal.
+- `https://ccru.cc/` is the outbound collective signal.
 - `/upward/` is an orbital route whose tuned state exposes a divisor lattice.
 - `/cootie-oracle/` remains a subordinate folded-corner route.
 - optional series metadata produces a dispatch mantle and source colophon while
@@ -143,10 +150,13 @@ writing ground.
 
 - accepted spec: none. the latest retired record is
   `specs/field-note-004-and-flowering.md`.
-- current focus: paired publication of 004 and 花信
+- current focus: footer contact decision
 - blockers: none
 
 ## Next useful action
+
+Decide whether to keep, replace or remove the footer mail link. It still
+uses the `cyphers.news` address with `rel="me"`.
 
 Check the published 花信 colophon against the sampler settings when
 reproducing the daughter's contribution.

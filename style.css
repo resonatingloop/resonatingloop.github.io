@@ -200,8 +200,8 @@ a { color: inherit; }
 .plate[data-tuned="geo"] .rings__atlas { opacity: 0.78; }
 .plate[data-tuned="geo"] .rings__group circle { stroke: var(--iris); }
 .plate[data-tuned="geo"] .rings__core { fill: var(--iris) !important; filter: drop-shadow(var(--glow-iris)); }
-.plate[data-tuned="cyphers"] .rings__carrier { opacity: 0.82; }
-.plate[data-tuned="cyphers"] .rings__group circle:last-child { stroke: var(--ember-bright); }
+.plate[data-tuned="collective"] .rings__carrier { opacity: 0.82; }
+.plate[data-tuned="collective"] .rings__group circle:last-child { stroke: var(--ember-bright); }
 .plate[data-tuned="upward"] .rings__lattice { opacity: 0.84; }
 .plate[data-tuned="upward"] .rings__group circle:nth-child(even) { stroke: var(--iris-2); }
 .plate[data-tuned="xenotation"] .rings__group circle:nth-child(2) { stroke: var(--ember-bright); }
@@ -347,7 +347,7 @@ a { color: inherit; }
 }
 .signal--geo .signal__glyph { color: var(--iris); }
 
-.signal--cyphers {
+.signal--collective {
   top: calc(50% - 285px);
   right: calc(50% + 205px);
   flex-direction: row-reverse;
@@ -452,7 +452,7 @@ a { color: inherit; }
     transition: opacity 260ms var(--ease-signal), transform 360ms var(--ease-signal);
   }
 
-  .signal--cyphers .signal__copy,
+  .signal--collective .signal__copy,
   .signal--upward .signal__copy {
     right: calc(100% + 0.35rem);
     left: auto;
@@ -536,7 +536,7 @@ a { color: inherit; }
   from { transform: translateX(0); opacity: 0.15; }
   to { transform: translateX(92px); opacity: 0.9; }
 }
-.plate[data-tuned="cyphers"] .rings__carrier-pulse {
+.plate[data-tuned="collective"] .rings__carrier-pulse {
   animation: carrier-run 1.4s linear infinite;
 }
 
@@ -923,7 +923,7 @@ body:not(.body--writing-series) .prose__home {
 
 @media (max-width: 980px) and (min-width: 761px) {
   .signal--geo { left: calc(50% + 170px); }
-  .signal--cyphers { right: calc(50% + 175px); }
+  .signal--collective { right: calc(50% + 175px); }
 }
 
 @media (max-width: 760px) {
@@ -970,7 +970,7 @@ body:not(.body--writing-series) .prose__home {
   }
   .signal,
   .signal--geo,
-  .signal--cyphers,
+  .signal--collective,
   .signal--writing {
     position: relative;
     inset: auto;
@@ -980,7 +980,7 @@ body:not(.body--writing-series) .prose__home {
     text-align: left;
     transform: none;
   }
-  .signal--cyphers { flex-direction: row; }
+  .signal--collective { flex-direction: row; }
   .signal--upward { flex-direction: row; text-align: left; }
   .signal:hover,
   .signal:focus-visible { transform: translateX(3px); }
@@ -1081,7 +1081,7 @@ body:not(.body--writing-series) .prose__home {
   }
   .rings { width: min(88vh, 620px); height: min(88vh, 620px); }
   .signal--geo { top: calc(50% - 235px); }
-  .signal--cyphers { top: calc(50% - 235px); }
+  .signal--collective { top: calc(50% - 235px); }
   .signal--xenotation { top: calc(50% - 165px); }
   .signal--upward { top: calc(50% + 155px); }
   .station-footer { bottom: 1.4rem; }
